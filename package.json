@@ -1,0 +1,13 @@
+{
+  "name": "freshmart",
+  "private": true,
+  "scripts": {
+    "setup": "npm.cmd --prefix backend install && npm.cmd --prefix frontend install",
+    "dev": "concurrently \"npm.cmd --prefix backend run dev\" \"npm.cmd --prefix frontend run dev\"",
+    "build": "npm.cmd --prefix frontend run build",
+    "start": "npm.cmd run build && npm.cmd --prefix backend start"
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.2"
+  }
+}
